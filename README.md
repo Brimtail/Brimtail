@@ -1,16 +1,18 @@
-## Hi there 👋
+<h1 align="center">🦝 Built by a raccoon in a hat</h1>
 
-<!--
-**Brimtail/Brimtail** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">Small paws, mostly awake at night.</p>
 
-Here are some ideas to get you started:
+- 🛠️ **Apps and tools** that take the boring parts off your hands.
+- 🤖 **AI experiments**, some smarter than others.
+- 🎮 **Games**, when we get distracted.
+- 🎩 **One raccoon** in charge of all of it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📌 Projects
+
+| Project | What it is | Status |
+| --- | --- | --- |
+| **Brimtail Studio** | A Windows app where Claude and Codex work on your projects as a team. | 🚧 In the works |
+
+<p align="center"><sub>Brimtail is independent. It isn't made or endorsed by Anthropic or OpenAI.</sub></p>
